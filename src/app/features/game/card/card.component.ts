@@ -26,10 +26,11 @@ import { PlayerOwner } from '../../../core/models/player.model';
       <div class="card__mid">
         <div class="card__left" aria-hidden="true">{{ formatVal(card.values.left) }}</div>
         <div class="card__art">
-          <div class="card__level" aria-hidden="true">{{ '★'.repeat(card.level) }}</div>
+          <div class="card__artwork" aria-hidden="true">{{ card.art }}</div>
           <div class="card__name">{{ card.name }}</div>
-          <div class="card__element" *ngIf="card.element !== 'none'" aria-hidden="true">
-            {{ elementIcon(card.element) }}
+          <div class="card__meta" aria-hidden="true">
+            <span class="card__level">{{ '★'.repeat(card.level) }}</span>
+            <span class="card__element-badge" *ngIf="card.element !== 'none'">{{ elementIcon(card.element) }}</span>
           </div>
         </div>
         <div class="card__right" aria-hidden="true">{{ formatVal(card.values.right) }}</div>

@@ -30,5 +30,6 @@ export interface Card {
   name: string;
   level: number;  // 1–10
   element: CardElement;
+  art: string;    // emoji used as card artwork
   values: CardValues;
 }

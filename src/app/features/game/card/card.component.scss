@@ -68,30 +68,40 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 4px;
+    justify-content: center;
+    gap: 2px;
     overflow: hidden;
   }
 
-  &__level {
-    font-size: 7px;
-    color: #f1c40f;
-    letter-spacing: -1px;
-    white-space: nowrap;
-    overflow: hidden;
-    max-width: 70px;
-    text-overflow: clip;
+  &__artwork {
+    font-size: 2.8em;
+    line-height: 1;
+    flex-shrink: 0;
   }
 
   &__name {
-    font-size: 6px;
+    font-size: 5.5px;
     color: #a0c4ff;
     text-align: center;
-    line-height: 1.4;
+    line-height: 1.3;
     word-break: break-word;
     max-width: 70px;
   }
 
-  &__element {
-    font-size: 6em;
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  &__level {
+    font-size: 6px;
+    color: #f1c40f;
+    letter-spacing: -1px;
+    white-space: nowrap;
+  }
+
+  &__element-badge {
+    font-size: 0.9em;
   }
 }
