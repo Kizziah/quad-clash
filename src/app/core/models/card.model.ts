@@ -1,0 +1,25 @@
+export type CardElement =
+  | 'none'
+  | 'fire'
+  | 'ice'
+  | 'thunder'
+  | 'earth'
+  | 'poison'
+  | 'wind'
+  | 'water'
+  | 'holy';
+
+export interface CardValues {
+  top: number;    // 1–10
+  right: number;
+  bottom: number;
+  left: number;
+}
+
+export interface Card {
+  id: number;
+  name: string;
+  level: number;  // 1–10
+  element: CardElement;
+  values: CardValues;
+}

@@ -1,0 +1,97 @@
+.card {
+  position: relative;
+  width: 130px;
+  height: 160px;
+  background: linear-gradient(135deg, #0a1628 0%, #0d2145 100%);
+  border: 2px solid #2a4a7f;
+  border-radius: 8px;
+  display: grid;
+  grid-template-rows: 28px 1fr 28px;
+  grid-template-columns: 28px 1fr 28px;
+  align-items: center;
+  justify-items: center;
+  cursor: default;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.2s ease;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: #c8d8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+
+  &--player {
+    border-color: #4a90d9;
+    background: linear-gradient(135deg, #0a1a3a 0%, #0d2a5a 100%);
+    box-shadow: 0 2px 12px rgba(74, 144, 217, 0.4);
+  }
+
+  &--opponent {
+    border-color: #c0392b;
+    background: linear-gradient(135deg, #2a0a0a 0%, #4a0d0d 100%);
+    box-shadow: 0 2px 12px rgba(192, 57, 43, 0.4);
+  }
+
+  &--selected {
+    border-color: #f1c40f;
+    box-shadow: 0 0 16px rgba(241, 196, 15, 0.8);
+    transform: translateY(-4px);
+  }
+
+  &--selectable {
+    cursor: pointer;
+    &:hover {
+      border-color: #a0c4ff;
+      transform: translateY(-3px);
+      box-shadow: 0 4px 16px rgba(160, 196, 255, 0.5);
+    }
+    &:focus-visible {
+      outline: 3px solid #f1c40f;
+      outline-offset: 3px;
+      border-color: #f1c40f;
+    }
+  }
+
+  &__top    { grid-column: 2; grid-row: 1; font-size: 15px; font-weight: bold; color: #fff; }
+  &__bottom { grid-column: 2; grid-row: 3; font-size: 15px; font-weight: bold; color: #fff; }
+  &__left   { font-size: 15px; font-weight: bold; color: #fff; }
+  &__right  { font-size: 15px; font-weight: bold; color: #fff; }
+
+  &__mid {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0 4px;
+  }
+
+  &__art {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    overflow: hidden;
+  }
+
+  &__level {
+    font-size: 7px;
+    color: #f1c40f;
+    letter-spacing: -1px;
+    white-space: nowrap;
+    overflow: hidden;
+    max-width: 70px;
+    text-overflow: clip;
+  }
+
+  &__name {
+    font-size: 6px;
+    color: #a0c4ff;
+    text-align: center;
+    line-height: 1.4;
+    word-break: break-word;
+    max-width: 70px;
+  }
+
+  &__element {
+    font-size: 6em;
+  }
+}
