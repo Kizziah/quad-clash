@@ -62,6 +62,8 @@ export class CardComponent {
     const icons: Record<string, string> = {
       fire: '🔥', ice: '❄️', thunder: '⚡', earth: '🌍',
       poison: '☠️', wind: '🌀', water: '💧', holy: '✨',
+      dragon: '🐉', ghost: '👻', ogre: '👹', goblin: '👺',
+      undead: '💀', zombie: '🧟', vampire: '🧛', troll: '🧌', alien: '👽',
     };
     return icons[el] ?? '';
   }

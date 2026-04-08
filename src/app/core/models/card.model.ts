@@ -7,7 +7,16 @@ export type CardElement =
   | 'poison'
   | 'wind'
   | 'water'
-  | 'holy';
+  | 'holy'
+  | 'dragon'
+  | 'ghost'
+  | 'ogre'
+  | 'goblin'
+  | 'undead'
+  | 'zombie'
+  | 'vampire'
+  | 'troll'
+  | 'alien';
 
 export interface CardValues {
   top: number;    // 1–10
